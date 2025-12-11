@@ -1,0 +1,122 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 65%;
+  margin: 25px auto 0;
+}
+
+.title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title svg {
+  background-color: rgba(85, 163, 240, 1);
+  color: #fff;
+  box-shadow: 0 0 1px 1px rgba(85, 163, 240, 1);
+  border-radius: 5px;
+  padding: 1px 1px 3px;
+  font-size: 22px;
+}
+
+.title div {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.title div h2 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.title button {
+  background-color: rgba(85, 163, 240, 1);
+  color: #fff;
+  border-radius: 8px;
+}
+
+.title button:hover {
+  background-color: rgb(53, 143, 234);
+}
+
+.table {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 0 2px 1px rgb(176, 176, 176);
+  border-spacing: 0;
+}
+
+.table thead {
+  height: 50px;
+}
+
+.table thead tr {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.bulkDel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  margin: auto;
+  line-height: 3rem;
+  gap: 5px;
+}
+
+.bulkDel label {
+  font-size: 0.5rem;
+  font-weight: 700;
+}
+
+.table tbody {
+  background-color: #fff;
+}
+
+.table tbody tr {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.table tr {
+  box-shadow: 0 1px 0 0 rgb(240, 240, 240);
+}
+
+.table tbody tr:last-child {
+  box-shadow: none;
+}
+
+.table tbody tr:last-child td:first-child {
+  border-bottom-right-radius: 8px;
+}
+
+.table tbody tr:last-child td:last-child {
+  border-bottom-left-radius: 8px;
+}
+
+.action button {
+  background-color: inherit;
+  padding: 0;
+  margin: 4px;
+}
+
+.action button:first-child {
+  color: rgba(74, 222, 128, 1);
+}
+
+.action button:last-child {
+  color: rgba(244, 63, 94, 1);
+}
+
+.action button svg {
+  width: 25px;
+  height: 25px;
+}
+
+input[type="checkbox"] {
+  accent-color: rgba(85, 163, 240, 1);
+}

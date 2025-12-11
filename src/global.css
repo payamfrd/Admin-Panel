@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  font-family: "Vazirmatn", Arial, Helvetica, sans-serif;
+}
+
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: normal;
+  src: url("./assets/fonts/Vazirmatn[wght].woff2") format("woff2"),
+    url("./assets/fonts/Vazirmatn[wght].ttf") format("ttf");
+}
+
+body {
+  direction: rtl;
+  margin: 0 auto;
+  text-align: center;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: sans-serif;
+  background-color: rgba(247, 248, 248, 1);
+}
+
+input,
+button {
+  padding: 8px 10px;
+  margin: 5px 0;
+}
+
+button {
+  cursor: pointer;
+}

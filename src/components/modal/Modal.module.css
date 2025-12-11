@@ -1,0 +1,73 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 50;
+}
+
+.modal {
+  background: #fff;
+  padding: 20px;
+  width: 350px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.modal input {
+  box-shadow: 0 0 2px 0 gray;
+  width: 100%;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.modal input:focus {
+  box-shadow: 0 0 5px 0 gray;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.actions button {
+  border-radius: 8px;
+  padding: 8px 50px;
+}
+
+.cancel {
+  background: rgba(223, 223, 223, 1);
+}
+
+.cancel:hover {
+  box-shadow: 0 0 3px 0 gray;
+}
+
+.delete {
+  background: #e63946;
+  color: white;
+}
+
+.delete:hover {
+  box-shadow: 0 0 3px 0 #e63946;
+}
+.confirm {
+  background: rgba(85, 163, 240, 1);
+  color: #fff;
+}
+
+.confirm:hover {
+  box-shadow: 0 0 5px 0 rgb(124, 180, 235);
+}
+
+.error {
+  color: #ff4c4c;
+  font-size: 0.85rem;
+  margin-top: -5px;
+  margin-bottom: 8px;
+}

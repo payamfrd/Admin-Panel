@@ -1,0 +1,107 @@
+.header {
+  display: flex;
+  width: 65%;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+  box-shadow: 0 0 2px 1px rgb(176, 176, 176);
+  margin-top: 10px;
+  background-color: #fff;
+  border-radius: 8px;
+}
+
+.searchBox {
+  width: calc(80% - 4px);
+  display: flex;
+  align-items: center;
+  padding: 0 2px;
+}
+
+.searchBox span {
+  font-size: 20px;
+  background-color: #fff;
+  padding: 7px 10px;
+  text-align: center;
+  line-height: 1rem;
+}
+
+.line::before {
+  content: "";
+  color: rgba(228, 228, 228, 1);
+  font-size: 1.4rem;
+  border-right: 2px solid rgba(228, 228, 228, 1);
+  margin-left: 5px;
+}
+
+.searchBox input {
+  width: 100%;
+  margin: 0;
+}
+
+.profileBtn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+  padding: 0;
+  margin: 0;
+  background-color: #fff;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.profileBtn:hover {
+ text-shadow: 0 0 15px gray;
+}
+
+.profileWrapper button svg {
+  width: 40px;
+  height: 40px;
+}
+
+.profileWrapper button div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 5px 0;
+}
+
+.profileWrapper button div p {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(40, 40, 40, 1);
+}
+
+.profileWrapper button div span {
+  font-size: 12px;
+  font-weight: 300;
+  color: rgba(40, 40, 40, 1);
+}
+
+.profileWrapper {
+  position: relative;
+}
+
+.dropdown {
+  position: absolute;
+  top: 52px;
+  right: 0;
+  background: #fff;
+  color: rgba(40, 40, 40, 1);
+  border-radius: 6px;
+  width: 150px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 20;
+}
+
+.dropdownItem {
+  width: 100%;
+  background-color: transparent;
+}
+
+.dropdownItem:hover {
+  font-weight: 800;
+ text-shadow: 0 0 15px gray;
+}
